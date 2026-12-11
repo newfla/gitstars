@@ -27,7 +27,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 bon = "3.9.1"
-gitlab = "0.1905.0"
+gitlab = "0.1906.1"
 octocrab = "0.55.0"
 thiserror = "2.0.18"
 tokio = { version = "1.51.1", features = ["full"] }
